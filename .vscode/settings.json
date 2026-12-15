@@ -1,0 +1,6 @@
+{
+  "python.venvPath": "${workspaceFolder}",
+  "python.defaultInterpreterPath": "/run/media/jsl/JxL_Storage_0/_Code/kms/.venv/bin/python",
+  "python.pythonPath": "/run/media/jsl/JxL_Storage_0/_Code/kms/.venv/bin/python",
+  "python.terminal.activateEnvironment": true
+}
